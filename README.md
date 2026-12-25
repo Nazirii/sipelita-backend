@@ -1,6 +1,6 @@
 # SIPELITA Backend
 
-REST API for a Ministry of Environment (Indonesia) system where provincial and regency environment offices submit environmental performance reports, and the ministry data center reviews, scores, and ranks them.
+REST API for a Kementerian Lingkungan Hidup (Indonesia) system where provincial and regency environment offices submit environmental performance reports, and the ministry data center reviews, scores, and ranks them.
 
 **My role:** backend developer
 **Frontend:** [sipelita-frontend](https://github.com/Nazirii/sipelita-frontend)
